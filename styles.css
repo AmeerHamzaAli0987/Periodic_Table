@@ -1,0 +1,34 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+*p{
+ display: inline;
+}
+body{
+  background-color: rgb(64, 117, 147)
+ 
+}
+.head01{
+  font-size: 2.5em;
+  text-align: center;
+ color: black;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ font-weight: 900;
+ font-style: oblique;
+}
+td{
+  border: 1px solid white;
+  empty-cells: hide;
+  transition: 0.2s;
+  justify-content: center;
+}
+.row01:hover {
+
+  box-shadow: 0 1px 20px rgba(183, 170, 170, 0.3);
+  color: rgb(239, 234, 234);
+ justify-items: center;
+ transform: scale(1.1);
+ 
+}
+
